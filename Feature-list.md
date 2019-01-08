@@ -1,8 +1,8 @@
 ### Statusline
-* must smart search(usd conversion et. all)
+* smart search(arithmetics, currency conversion et. all)
 
 ### History Page
-* must be searchable.
-* must be pluggable so that one could write plugins such as:
+* searchable
+* pluggable: plugins like the following should be possible:
     * history shows only unique domain names.
     * history shows only unique base urls.
