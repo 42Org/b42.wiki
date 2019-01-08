@@ -1,3 +1,6 @@
+### Statusline
+* must smart search(usd conversion et. all)
+
 ### History Page
 * must be searchable.
 * must be pluggable so that one could write plugins such as:
