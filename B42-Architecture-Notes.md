@@ -11,3 +11,18 @@
 - [ ] -s --safe-mode
 - [ ] -z --size width height -> start window with a specified width and height.
 
+### UI
+Ui should be entirely done in webgl, that exposes api to update modify and draw elements in the browser
+window thus it gives us the facility to draw any kind of UI elements imaginable. So that the modeline
+can be scriptable.
+
+- [ ] Open/Follow Drawer can be build on Webgl for speed as opposed to html elements.
+- [ ] UI exposes controls API.
+- [ ] Exposes API to open native software using electron/shell api. This can be used to open downloaded files in file manager or respective document viewer.
+
+
+### API
+
+* An FS Api is required to access the filesystem implemented on ipcRenderer and ipcMain, this would
+facilitate in making a simple function like reload-config or load-file/source that would be able to live reload all config at whim and able to rebuild the UI.
+
