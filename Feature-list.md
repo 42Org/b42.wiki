@@ -9,3 +9,6 @@
 
 ### Functions
 * `:cabbrev` like in vim(abbreviations for the commandline)
+* Emacs like interactive functions using (interactive) and variadic 
+  functions so that arguments can be passed in one shot like the above :cabbrev or
+  it prompts you for input keeps compatibility with both emacs and vim way of ding things.
