@@ -3,11 +3,11 @@
 - [ ] -r --debug -> For interactive repl also runs eval-form on the renderer with `:verbose true`
 - [ ] -e --eval -> eval some clojurescript after loading the config.
 - [ ] -p --profile -> start with profile <path>
-- [ ] -v --version
+- [X] -v --version
 - [ ] -t --new-tab
 - [ ] -w --new-window
 - [ ] -n --new-instance
-- [ ] -h --help
+- [X] -h --help
 - [ ] -s --safe-mode
 - [ ] -z --size width height -> start window with a specified width and height.
 
@@ -25,4 +25,6 @@ can be scriptable.
 
 * An FS Api is required to access the filesystem implemented on ipcRenderer and ipcMain, this would
 facilitate in making a simple function like reload-config or load-file/source that would be able to live reload all config at whim and able to rebuild the UI.
+
+* A `(require 'namespace)` function is needed in renderer that resolves new namespaces from app source directory or load-path if specified in that order.
 
