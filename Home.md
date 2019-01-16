@@ -1,3 +1,3 @@
 Welcome to the b42 wiki!
 
-[B42 Architecture Notes](./B42-Architecture-Notes.md)
+[B42 Architecture Notes](https://github.com/42Org/b42/wiki/B42-Architecture-Notes)
