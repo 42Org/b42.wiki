@@ -1,6 +1,6 @@
 ### B42 commandline flags.
 * Common Flags ..
-- [ ] -r --debug -> For interactive repl.
+- [ ] -r --debug -> For interactive repl also runs eval-form on the renderer with `:verbose true`
 - [ ] -e --eval -> eval some clojurescript after loading the config.
 - [ ] -p --profile -> start with profile <path>
 - [ ] -v --version
